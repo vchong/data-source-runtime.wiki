@@ -6,6 +6,10 @@ When there is a new release of Yoda Executor, it is possible to modify the exist
     <dl>
         <img src="https://user-images.githubusercontent.com/26691764/175244079-fc08ebfb-6ba4-4f55-8dab-d459b2f0e992.png" width="800"/>
     </dl>
+- Click the "Configuration" tab and "Edit" button
+    <dl>
+        <img src="https://i.imgur.com/rhTIWLv.png" width="800"/>
+    </dl>
 - 1024 MB Memory and 12 sec Timeout in "Basic settings"
     <dl>
         <img src="https://i.imgur.com/qyTX3ju.png" width="800"/>
